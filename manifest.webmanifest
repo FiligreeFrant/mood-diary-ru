@@ -1,0 +1,17 @@
+{
+  "name": "Тихий день — дневник настроения",
+  "short_name": "Тихий день",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17191f",
+  "theme_color": "#17191f",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
